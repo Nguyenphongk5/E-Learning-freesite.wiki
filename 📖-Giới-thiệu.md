@@ -1,0 +1,1 @@
+E-Learning Freesite là một nền tảng học tập trực tuyến miễn phí, được thiết kế nhằm cung cấp các khóa học, tài liệu giảng dạy và tạo môi trường tương tác hiệu quả giữa giảng viên và học viên. Dự án hướng tới mục tiêu mang lại trải nghiệm học tập linh hoạt, dễ sử dụng và hoàn toàn miễn phí cho cộng đồng.
